@@ -1,5 +1,7 @@
 # ECG Denoising in Bounded Variation ($BV$) Spaces
 
+[![Overleaf Report](https://img.shields.io/badge/Report-Overleaf-47A141?logo=overleaf&logoColor=white)](https://www.overleaf.com/project/6b32f61f1509d2dfd6e33dab/share#a50533700947a09dcc742184017059a46d422c7aee761ebf)
+
 A rigorous mathematical and clinical comparison of **1D Total Variation (TV) Denoising** in Bounded Variation ($BV$) spaces versus classical **$L^2$ Tikhonov ($H^1$) regularization** and **Butterworth filtering** on real electrocardiographic (ECG) signals from the PhysioNet *MIT-BIH Noise Stress Test Database* (`nstdb`).
 
 ## Motivation
